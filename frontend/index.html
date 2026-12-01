@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Student register</h1>
+
+    <form id="student-form" novalidate>
+      <label for="name">Student name</label>
+      <input id="name" name="name" type="text" autocomplete="name" required>
+
+      <label for="email">Email address</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+
+      <button type="submit">Add student</button>
+      <p id="message" role="status"></p>
+    </form>
+
+    <h2>Registered students</h2>
+    <ul id="student-list"></ul>
+    <p id="empty">No students yet. Add the first one above.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

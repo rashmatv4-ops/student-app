@@ -1,0 +1,11 @@
+{
+  "name": "student-frontend",
+  "version": "1.0.0",
+  "description": "Student register frontend",
+  "main": "dev-server.js",
+  "scripts": {
+    "start": "node dev-server.js"
+  },
+  "dependencies": {},
+  "engines": { "node": ">=18" }
+}
