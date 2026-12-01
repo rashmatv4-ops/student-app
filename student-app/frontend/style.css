@@ -1,0 +1,90 @@
+:root {
+  --bg: #f5f7fa;
+  --surface: #ffffff;
+  --text: #1c2430;
+  --muted: #5d6b7c;
+  --line: #d5dce5;
+  --accent: #1f5fbf;
+  --error: #b3261e;
+  --ok: #1b7a3d;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141a22;
+    --surface: #1c242f;
+    --text: #e8edf3;
+    --muted: #9aa8b8;
+    --line: #2f3b4a;
+    --accent: #6ea4f4;
+    --error: #f2a29b;
+    --ok: #7fd49a;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.5 "Segoe UI", system-ui, sans-serif;
+}
+main { max-width: 36rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
+h1 { font-size: 1.75rem; margin: 0 0 1.5rem; }
+h2 { font-size: 1.15rem; margin: 2.5rem 0 0.75rem; }
+form {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1.25rem;
+  display: grid;
+  gap: 0.35rem;
+}
+label { font-weight: 600; margin-top: 0.5rem; }
+input {
+  font: inherit;
+  padding: 0.6rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text);
+}
+input:focus-visible, button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+button {
+  font: inherit;
+  font-weight: 600;
+  margin-top: 1rem;
+  padding: 0.65rem 1rem;
+  border: 0;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+}
+button.remove {
+  margin: 0;
+  padding: 0.3rem 0.65rem;
+  background: transparent;
+  color: var(--error);
+  border: 1px solid var(--line);
+  font-weight: 500;
+}
+#message { min-height: 1.5rem; margin: 0.5rem 0 0; }
+#message.error { color: var(--error); }
+#message.ok { color: var(--ok); }
+ul { list-style: none; margin: 0; padding: 0; }
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+}
+li strong { display: block; }
+li span { color: var(--muted); font-size: 0.95rem; word-break: break-all; }
+#empty { color: var(--muted); }

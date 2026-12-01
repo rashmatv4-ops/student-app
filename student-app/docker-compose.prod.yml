@@ -1,0 +1,12 @@
+services:
+  backend:
+    image: ${IMAGE_PREFIX}-backend:latest
+    restart: always
+
+  frontend:
+    image: ${IMAGE_PREFIX}-frontend:latest
+    restart: always
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
